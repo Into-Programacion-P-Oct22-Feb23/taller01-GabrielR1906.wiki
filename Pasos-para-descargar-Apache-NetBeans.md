@@ -1,0 +1,1 @@
+Paso 1: Buscamos en tu navegador de preferencia "NetBeans" y seleccionamos la primera opción
